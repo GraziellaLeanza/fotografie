@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nachtfotografie & Milchstraße – Workshop – Graziella Leanza</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<main>
+
+  <nav class="home-leiste home-leiste-auf-bild" aria-label="Zur Startseite">
+    <a class="seiten-knopf" href="index.html">Home</a>
+  </nav>
+
+  <section class="workshop-hero" style="background-image: linear-gradient(180deg, rgba(13,11,18,0.3), rgba(13,11,18,0.8)), url('assets/img/portfolio-nacht-milchstrasse.jpg');">
+    <p class="kicker">Workshop</p>
+    <h1>Nachtfotografie &amp; Milchstraße</h1>
+    <p>[Platzhaltertext – wird später ersetzt] Ein Abend unter freiem Himmel: Kameraeinstellungen, Ausrüstung und die besten Orte, um die Milchstraße festzuhalten.</p>
+  </section>
+
+  <div class="workshop-detail-layout">
+
+    <div class="workshop-detail-main">
+
+      <section class="workshop-detail-section">
+        <h2>Beschreibung</h2>
+        <p>[Platzhaltertext – wird später ersetzt] In diesem Workshop lernst du Schritt für Schritt, wie Langzeitbelichtungen bei Nacht gelingen: die richtige Kameraeinstellung (Blende, ISO, Verschlusszeit), Fokussieren im Dunkeln und wie man die Milchstraße überhaupt findet. Wir üben gemeinsam vor Ort und werten die Ergebnisse danach zusammen aus.</p>
+      </section>
+
+      <section class="workshop-detail-section">
+        <h2>Zielgruppe</h2>
+        <p>[Platzhaltertext – wird später ersetzt] Einsteiger:innen mit einer Kamera, die manuelle Einstellungen erlaubt (Spiegelreflex- oder Systemkamera). Vorkenntnisse in der Langzeitbelichtung sind nicht nötig.</p>
+      </section>
+
+      <section class="workshop-detail-section">
+        <h2>Mitbringen</h2>
+        <ul class="workshop-mitbringen-list">
+          <li>[Platzhalter] Eigene Kamera mit manuellem Modus</li>
+          <li>[Platzhalter] Stativ</li>
+          <li>[Platzhalter] Warme Kleidung (abends kann es kühl werden)</li>
+          <li>[Platzhalter] Taschenlampe oder Stirnlampe mit Rotlicht-Modus</li>
+        </ul>
+      </section>
+
+      <section class="workshop-detail-section">
+        <h2>Termine</h2>
+        <ul class="workshop-termine-list" id="workshop-termine-liste"></ul>
+      </section>
+
+    </div>
+
+    <div class="workshop-detail-side">
+
+      <section class="workshop-detail-section">
+        <h2>Termin</h2>
+        <div
+          class="mini-calendar"
+          id="workshop-kalender"
+          data-termine="2027-01-09,2027-01-23"
+          data-start="18:00"
+          data-ende="02:00"
+          data-titel="Nachtfotografie &amp; Milchstraße"
+          data-ort="[Platzhalter] Treffpunkt wird noch bekannt gegeben"
+        ></div>
+        <p class="calendar-hint">Klicke auf einen markierten Tag, um einen Termin auszuwählen.</p>
+        <div class="termin-auswahl" id="termin-auswahl" aria-live="polite" hidden>
+          <strong>Dein gewählter Termin:</strong>
+          <span id="termin-auswahl-text"></span>
+        </div>
+        <div class="ics-download" id="ics-download" hidden>
+          <a class="btn" id="ics-download-link" download="nachtfotografie-workshop.ics">Termin als .ics herunterladen</a>
+        </div>
+      </section>
+
+      <section class="workshop-detail-section">
+        <h2>Kursgebühr</h2>
+        <p class="workshop-price">[Platzhalter] 89,00 €</p>
+        <button type="button" class="btn" id="workshop-zahlung-button">Zur Buchung</button>
+        <p class="payment-notice" id="workshop-termin-fehlt" role="alert" hidden>Bitte wähle zuerst einen Termin im Kalender.</p>
+        <p class="payment-notice" id="workshop-zahlung-auswahl" hidden>Gewählter Termin: <span id="workshop-zahlung-termin"></span></p>
+        <p class="payment-notice" id="workshop-zahlung-hinweis" hidden>Prototyp – Zahlungsanbindung folgt in einer späteren Phase.</p>
+      </section>
+
+      <section class="workshop-detail-section">
+        <p>Falls kein Termin geplant ist, gerne anfragen.</p>
+        <button type="button" class="btn workshop-anfragen">Anfragen</button>
+      </section>
+
+    </div>
+
+  </div>
+
+  <nav class="zurueck-leiste" aria-label="Eine Ebene zurück">
+    <a class="seiten-knopf zurueck-knopf" href="workshops.html">← Zurück zu den Workshops</a>
+  </nav>
+</main>
+
+<dialog class="anfrage-dialog" id="anfrage-dialog">
+  <p>Anfrage-Funktion folgt in einer späteren Phase.</p>
+  <button type="button" class="btn" id="anfrage-dialog-schliessen">Schließen</button>
+</dialog>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Graziella Leanza — Prototyp für die Kursprüfung</p>
+  <a class="seiten-knopf" href="impressum.html">Impressum &amp; Datenschutz</a>
+</footer>
+
+<script src="assets/js/nav.js?v=2"></script>
+<script src="assets/js/seiten-navigation.js"></script>
+<script src="assets/js/parallax.js"></script>
+<script src="assets/js/workshop-detail.js"></script>
+</body>
+</html>

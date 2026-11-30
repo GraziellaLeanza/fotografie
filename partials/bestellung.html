@@ -1,0 +1,44 @@
+<meta charset="UTF-8">
+
+<template id="vorlage-bestellmaske">
+  <div class="bestellmaske">
+    <label class="product-option">
+      <span>Papier</span>
+      <select class="product-papier">
+        <option>Fotopapier matt</option>
+        <option>Fotopapier glänzend</option>
+        <option>Leinwand</option>
+      </select>
+    </label>
+
+    <label class="product-option">
+      <span>Größe</span>
+      <select class="product-groesse">
+        <option>20 × 30 cm</option>
+        <option>30 × 45 cm</option>
+        <option>60 × 90 cm</option>
+      </select>
+    </label>
+
+    <button type="button" class="btn add-to-cart">In den Warenkorb</button>
+  </div>
+</template>
+
+<button type="button" class="cart-toggle" id="warenkorb-toggle" aria-label="Warenkorb öffnen">
+  Warenkorb (<span id="warenkorb-anzahl">0</span>)
+</button>
+
+<aside class="cart-panel" id="warenkorb-panel">
+  <div class="cart-panel-header">
+    <h2>Warenkorb</h2>
+    <button type="button" class="cart-close" id="warenkorb-schliessen" aria-label="Warenkorb schließen">×</button>
+  </div>
+
+  <p class="cart-empty" id="warenkorb-leer">Dein Warenkorb ist noch leer.</p>
+  <ul class="cart-items" id="warenkorb-artikel"></ul>
+
+  <button type="button" class="btn cart-checkout" id="warenkorb-kasse">Zur Kasse</button>
+  <p class="cart-checkout-notice" id="warenkorb-kasse-hinweis" hidden>
+    Prototyp – Zahlungsanbindung folgt in einer späteren Phase.
+  </p>
+</aside>
